@@ -1,4 +1,4 @@
-- 👋 Hi, I’m Adi! I am a rising senior studying Computer Science at Syracuse University. 
+- 👋 Hi, I’m Adi! I am a senior studying Computer Science at Syracuse University. 
 - 👀 I like to try as many different areas as possible. Currently focusing on Business Analysis projects
 and my research work involving ML model for AI image detection
 - 🌱 Love to work on my discord bot on the side!
